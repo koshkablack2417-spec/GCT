@@ -3,9 +3,10 @@ config_version=5
 
 [application]
 config/name="GRAND COAST"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://scenes/menu.tscn"
 
 [autoload]
+SaveManager="*res://scripts/save_manager.gd"
 InputSetup="*res://scripts/vehicle_input.gd"
 
 [display]
