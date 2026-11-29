@@ -1,0 +1,70 @@
+[
+  {
+    "id": "los_pacos",
+    "name": "Los Pacos",
+    "type": "district",
+    "phase": 1,
+    "notes": "Initial residential district and starting area."
+  },
+  {
+    "id": "fuengirola_center",
+    "name": "Fuengirola town center",
+    "type": "district",
+    "phase": 2
+  },
+  {
+    "id": "miramar",
+    "name": "Centro Comercial Miramar",
+    "type": "shopping_mall",
+    "phase": 2,
+    "features": [
+      "parking",
+      "phone_shop",
+      "clothing_shops",
+      "food_area",
+      "cinema_concept"
+    ]
+  },
+  {
+    "id": "ceip_syalis",
+    "name": "CEIP Syalis-inspired school",
+    "type": "school",
+    "phase": 2,
+    "features": [
+      "infantil",
+      "primary_1_to_6",
+      "4A",
+      "4B",
+      "dining_room",
+      "library",
+      "administration",
+      "sports_spaces",
+      "multipurpose_hall"
+    ],
+    "accuracy_note": "Campus concept informed by public descriptions; exact room layouts and classroom interiors are unverified approximations."
+  },
+  {
+    "id": "fuengirola_beach",
+    "name": "Fuengirola beach promenade",
+    "type": "coast",
+    "phase": 2
+  },
+  {
+    "id": "fuengirola_harbor",
+    "name": "Fuengirola harbor",
+    "type": "harbor",
+    "phase": 2
+  },
+  {
+    "id": "castillo_sohail",
+    "name": "Castillo Sohail area",
+    "type": "landmark",
+    "phase": 2
+  },
+  {
+    "id": "malaga_waterfront",
+    "name": "Málaga waterfront",
+    "type": "district",
+    "phase": 3
+  }
+]
