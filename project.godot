@@ -8,6 +8,7 @@ run/main_scene="res://scenes/menu.tscn"
 [autoload]
 SaveManager="*res://scripts/save_manager.gd"
 InputSetup="*res://scripts/vehicle_input.gd"
+MissionManager="*res://scripts/mission_manager.gd"
 
 [display]
 window/size/viewport_width=1280
