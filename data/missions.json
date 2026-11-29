@@ -1,0 +1,317 @@
+{
+  "campaign": "GRAND COAST",
+  "total_main_missions": 50,
+  "missions": [
+    {
+      "id": 1,
+      "title": "A New Day",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 2,
+      "title": "Our Neighborhood",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 3,
+      "title": "First Drive",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 4,
+      "title": "Miramar",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 5,
+      "title": "New Phone",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 6,
+      "title": "Fresh Cut",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 7,
+      "title": "Meet-up",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 8,
+      "title": "Family Plans",
+      "chapter": 1,
+      "status": "planned"
+    },
+    {
+      "id": 9,
+      "title": "Stranger",
+      "chapter": 2,
+      "status": "planned"
+    },
+    {
+      "id": 10,
+      "title": "First Conversation",
+      "chapter": 2,
+      "status": "planned"
+    },
+    {
+      "id": 11,
+      "title": "Road Trip",
+      "chapter": 2,
+      "status": "planned"
+    },
+    {
+      "id": 12,
+      "title": "An Old Friend",
+      "chapter": 2,
+      "status": "planned"
+    },
+    {
+      "id": 13,
+      "title": "Evening by the Sea",
+      "chapter": 2,
+      "status": "planned"
+    },
+    {
+      "id": 14,
+      "title": "New Face",
+      "chapter": 2,
+      "status": "planned"
+    },
+    {
+      "id": 15,
+      "title": "Four Friends",
+      "chapter": 2,
+      "status": "planned",
+      "unlock_characters": [
+        "yashin",
+        "lucy"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Group Chat",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 17,
+      "title": "Four Phones",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 18,
+      "title": "Harbor Visit",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 19,
+      "title": "Big City",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 20,
+      "title": "Car Meet",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 21,
+      "title": "New Garage",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 22,
+      "title": "Evening Walk",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 23,
+      "title": "Big Celebration",
+      "chapter": 3,
+      "status": "planned"
+    },
+    {
+      "id": 24,
+      "title": "A Family Decision",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 25,
+      "title": "A New Family Member",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 26,
+      "title": "The Nursery",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 27,
+      "title": "First Days",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 28,
+      "title": "First Toys",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 29,
+      "title": "Family Day",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 30,
+      "title": "First Words",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 31,
+      "title": "Childcare",
+      "chapter": 4,
+      "status": "planned"
+    },
+    {
+      "id": 32,
+      "title": "First School Day",
+      "chapter": 4,
+      "status": "planned",
+      "location": "ceip_syalis"
+    },
+    {
+      "id": 33,
+      "title": "First Grade",
+      "chapter": 5,
+      "status": "planned",
+      "school_grade": "1º Primaria"
+    },
+    {
+      "id": 34,
+      "title": "New Teacher",
+      "chapter": 5,
+      "status": "planned"
+    },
+    {
+      "id": 35,
+      "title": "New Friends",
+      "chapter": 5,
+      "status": "planned"
+    },
+    {
+      "id": 36,
+      "title": "School Lunch",
+      "chapter": 5,
+      "status": "planned"
+    },
+    {
+      "id": 37,
+      "title": "Forgotten Things",
+      "chapter": 5,
+      "status": "planned"
+    },
+    {
+      "id": 38,
+      "title": "Second Grade",
+      "chapter": 5,
+      "status": "planned",
+      "school_grade": "2º Primaria"
+    },
+    {
+      "id": 39,
+      "title": "School Celebration",
+      "chapter": 5,
+      "status": "planned"
+    },
+    {
+      "id": 40,
+      "title": "Third Grade",
+      "chapter": 5,
+      "status": "planned",
+      "school_grade": "3º Primaria"
+    },
+    {
+      "id": 41,
+      "title": "Fourth Grade",
+      "chapter": 5,
+      "status": "planned",
+      "school_grade": "4º Primaria"
+    },
+    {
+      "id": 42,
+      "title": "Fifth Grade",
+      "chapter": 5,
+      "status": "planned",
+      "school_grade": "5º Primaria"
+    },
+    {
+      "id": 43,
+      "title": "Sixth Grade",
+      "chapter": 5,
+      "status": "planned",
+      "school_grade": "6º Primaria"
+    },
+    {
+      "id": 44,
+      "title": "New Horizons",
+      "chapter": 6,
+      "status": "planned"
+    },
+    {
+      "id": 45,
+      "title": "Dealership",
+      "chapter": 6,
+      "status": "planned"
+    },
+    {
+      "id": 46,
+      "title": "Big Garage",
+      "chapter": 6,
+      "status": "planned"
+    },
+    {
+      "id": 47,
+      "title": "City News",
+      "chapter": 6,
+      "status": "planned"
+    },
+    {
+      "id": 48,
+      "title": "Road Trip",
+      "chapter": 6,
+      "status": "planned"
+    },
+    {
+      "id": 49,
+      "title": "Old Friends",
+      "chapter": 6,
+      "status": "planned"
+    },
+    {
+      "id": 50,
+      "title": "GRAND COAST",
+      "chapter": 6,
+      "status": "planned"
+    }
+  ]
+}
