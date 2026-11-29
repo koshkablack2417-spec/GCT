@@ -2,42 +2,39 @@
 
 **OPEN WORLD • SPAIN**
 
-GRAND COAST is an original open-world life-and-adventure game prototype set on Spain's Costa del Sol. It draws on broad open-world genres while using original characters, stories, vehicle designs, interfaces, and assets.
+GRAND COAST is an original third-person open-world life-and-adventure game prototype set on Spain's Costa del Sol. It combines exploration, driving, character stories, family routines, school life, shops, and city activities using original characters, stories, brands, interfaces, vehicle designs and assets.
 
-## Status
+## Current status
+This is an early Godot 4 foundation with procedural blockout assets and design documentation. It is **not** a finished AAA game. The immediate target is a compact, tested vertical slice: one Los Pacos street block, one playable character, one drivable original car, one interior and one complete opening mission.
 
-This repository is the **foundation/prototype**, not a finished AAA game. The first milestone is a small, testable 3D vertical slice. A major-studio-scale open world requires a large team, substantial original assets, optimization, QA, and a long production schedule.
+## Engine
+- Godot 4.x / GDScript
+- PC is the first development target.
+- Open the repository folder in Godot 4.x, import assets, then run the configured main scene.
+- The current procedural meshes are placeholders and require Godot editor/runtime validation.
 
-## Engine and run
+## Current foundation
+- Project configuration, starter scene, player controller and save-data prototype.
+- Procedural blockout scripts/scenes for four characters, vehicle types, a stepped school reconstruction, Mediterranean buildings, palm tree and environment props.
+- Documentation for world, characters, mission campaign, PlayStation controls, asset catalog and production roadmap.
 
-- Godot 4.x, GDScript
-- Open the repository folder in Godot 4.x.
-- Import if prompted, then run `scenes/main.tscn`.
-- Current scene uses placeholder geometry; replace it with original optimized assets as production advances.
-
-## Included in this foundation
-
-- Godot project configuration.
-- Third-person capsule placeholder scene and movement controller.
-- Design documentation for characters, world, school, family systems, and the 50-mission campaign.
-- Production roadmap and scope guardrails.
+## Project principles
+- Original content only: no GTA source code, proprietary models, maps, logos, dialogue, music or character likenesses.
+- Realism means correct scale, good topology, PBR materials, believable lighting, rigging, animation, physics, sound and performance—not simply adding more polygons.
+- Start with a small area and validate it before expanding.
+- The CEIP Syalis interior is an approximation where exact reference material is unavailable.
+- School and family gameplay remains age-appropriate.
+- Do not label untested or placeholder systems as finished.
 
 ## Documentation
-
 - [Game design](docs/GAME_DESIGN.md)
 - [Mission campaign](docs/MISSIONS.md)
 - [World locations](docs/WORLD.md)
-- [Characters and progression](docs/CHARACTERS.md)
-- [Technical roadmap](docs/ROADMAP.md)
-
-## Design principles
-
-- Realistic visual direction: correct scale, physically based materials, believable lighting, animation, and sound.
-- Start small: one neighborhood block, one playable character, one vehicle, and a short mission.
-- Do not claim unverified school interiors are exact replicas.
-- Use original fictional vehicle designs and brands; do not copy licensed logos or exact proprietary models.
-- Keep family and school gameplay age-appropriate.
+- [Characters](docs/CHARACTERS.md)
+- [PlayStation controls](docs/PLAYSTATION_CONTROLS.md)
+- [3D asset catalog](docs/3D_ASSET_CATALOG.md)
+- [Production roadmap](docs/ROADMAP.md)
+- [Production bible](docs/PRODUCTION_BIBLE.md)
 
 ## License
-
 No license has been selected yet. Do not assume the project is open for reuse until a license is added.
