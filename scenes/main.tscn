@@ -1,0 +1,34 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_player"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_player"]
+radius = 0.38
+height = 1.8
+
+[sub_resource type="Environment" id="Environment_world"]
+background_mode = 1
+background_color = Color(0.45, 0.65, 0.82, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.8, 0.84, 0.9, 1)
+ambient_light_energy = 0.6
+
+[node name="GrandCoastPrototype" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_world")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+shadow_enabled = true
+light_energy = 1.1
+
+[node name="Ground" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.15, 0)
+
+[node name="GroundMesh" type="MeshInstance3D" parent="Ground"]
+mesh = PlaneMesh.new()
+scale = Vector3(30, 1, 30)
+
+[node name="GroundCollision" type="CollisionShape3D" parent="Ground"]
+shape = BoxShape3D.new()
