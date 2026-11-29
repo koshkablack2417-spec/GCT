@@ -1,38 +1,81 @@
-# Production Roadmap
+# GRAND COAST — Production Roadmap
 
-## Milestone 0 — foundation
-- [x] Godot project configuration.
-- [x] Starter 3D scene and basic player controller.
-- [x] Game design, world, characters, and mission documentation.
-- [ ] Validate project import and run in Godot.
-- [ ] Add lint/test workflow.
+## Production target
+Create an original, grounded third-person open-world game for PC first, with Costa del Sol-inspired geography and a modular architecture. The target is a polished, stable vertical slice before any attempt to scale the map. Console release is a separate later production track.
 
-## Milestone 1 — playable vertical slice
-One compact Los Pacos street block, one controllable character, camera/movement tuning, one original vehicle with enter/exit and basic driving, one short mission, interaction prompt/HUD, and stable performance on a defined PC target.
+## Milestone 0 — repository foundation
+- [x] Godot 4 project configuration and starter scene.
+- [x] Basic player controller and save-data prototype.
+- [x] Design, world, characters, mission and 3D asset documentation.
+- [x] First procedural blockout assets: four character variants, vehicle variants, school/building/environment props.
+- [ ] Import and run the complete project in Godot 4.
+- [ ] Add automated project validation and asset naming rules.
+- [ ] Resolve input-map conflicts and verify controller mappings on real hardware.
+
+## Milestone 1 — playable vertical slice (first release-quality target)
+- One compact, recognizable Los Pacos street block.
+- One fully controllable character with third-person camera.
+- One original vehicle with enter/exit, throttle, brake, reverse, steering, handbrake and camera.
+- One home interior, one street, one small shop and one mission destination.
+- One complete opening mission, objective tracker, map marker and mission completion.
+- Save/load with at least three slots and safe handling of corrupt/older saves.
+- Stable frame pacing on a defined PC target.
 
 ## Milestone 2 — character and interaction
-Character rig/state machine, interactions, dialogue, mission triggers, save/load, character select/switching.
+- Skeleton3D character rigs, locomotion state machine and AnimationTree.
+- Idle, walk, jog, sprint, turn, stop, interact, enter/exit vehicle.
+- Interaction raycasts, prompts, dialogue and NPC relationship flags.
+- Character switching with unlock conditions and safe spawn positions.
+- CoastChat and phone UI navigation.
 
-## Milestone 3 — world blockout
-Terrain/street layout, building blockouts/collision, sidewalks, streetlights, signs, vegetation, traffic/pedestrians, map and GPS.
+## Milestone 3 — world foundation
+- Height-aware terrain and road network.
+- Modular road, sidewalk, curb, crossing and junction meshes.
+- Building kits with doors, windows, collision and interior streaming.
+- Street furniture, vegetation, signs, streetlights and road markings.
+- World map, minimap, GPS routing and destination markers.
+- Traffic and pedestrian navigation with bounded population budgets.
 
 ## Milestone 4 — core locations
-Home, Miramar-inspired mall, CEIP Syalis-inspired school, barber, clothing shop, garage, café, beach, harbor.
+- Los Pacos residential zone and Konstantin/Miroslava home.
+- Miramar-inspired mall, with original store interiors and parking.
+- CEIP Syalis-inspired school campus and classroom/dining/library/sports spaces.
+- Garage, barber, clothing shop, café, beach, harbor and city-center blocks.
+- Málaga expansion only after the first district is stable.
 
 ## Milestone 5 — life simulation
-Phone/CoastChat, day/night/weather, household routines, child age stages/care, school timetable, school missions, parent missions.
+- Clock, calendar, day/night, weather and ambient sound.
+- NPC schedules and location-specific routines.
+- Phone: CoastChat, contacts, maps, camera, garage, missions, music and settings.
+- Family state, child age stages, care routines and home interactions.
+- School timetable, school arrival/pick-up and parent missions.
+- Save migration for family and calendar state.
 
-## Milestone 6 — campaign
-Unlock Yashin and Lucy, implement 50 missions, side missions/rewards, five-level fictional wanted system.
+## Milestone 6 — campaign and systemic gameplay
+- 50-mission story campaign in chapters.
+- Unlock Yashin and Lucy through original story missions.
+- Side activities, collectibles, shops and rewards.
+- Five-level fictional wanted/attention system with non-graphic game AI.
+- Police response and pursuit behavior as fictional gameplay systems.
+- Mission replay and post-campaign free roam.
 
-## Milestone 7 — visual/audio production
-Original character models/facial rigs, original vehicles/interiors, PBR environment assets, lighting/reflections/weather, animation, voice, music, ambience.
+## Milestone 7 — art and audio production
+- Blender-authored original character meshes, facial topology and facial rigs.
+- Original vehicles with complete interiors, wheel/suspension rigs and LODs.
+- PBR material sets: albedo, normal, roughness, metallic and AO.
+- High-quality environment assets, decals, signage and props.
+- Animation polish, facial expressions, ambient audio, original music and dialogue.
+- Lighting/reflection tuning and weather-specific material response.
 
-## Milestone 8 — optimization and release research
-Profiling, memory budgets, streaming/LODs, accessibility/localization, QA, bug triage, save migration.
+## Milestone 8 — optimization and release readiness
+- Profiling, memory budgets, occlusion culling, LODs and world streaming.
+- Save/load stress tests and crash recovery.
+- Accessibility, localization, input rebinding and UI scaling.
+- QA passes for missions, navigation, vehicles, NPCs and saves.
+- Platform-specific research and compliance.
 
-## Platform note
-PC is the first development target. PlayStation release requires appropriate Sony developer program access, platform SDKs, compliance work, and certification. Do not promise PS4/PS5 deployment until these requirements are met.
+## Platform strategy
+PC is the first development target. PS4/PS5 release requires Sony developer program access, platform SDKs, hardware testing, compliance and certification. A Godot PC prototype is not automatically a PlayStation build.
 
-## Scope
-A one-hour session can create a foundation and write design/code files; it cannot produce a complete photorealistic open-world game. Build and test a small slice repeatedly, then expand.
+## Honest scope
+A complete AAA-scale open world, photorealistic asset library and full campaign cannot be produced in one chat turn or by generating primitive meshes. Work in tested milestones. A feature is "implemented" only after its code/assets are in the repository and the project has been run and checked in Godot.
