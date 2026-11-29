@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "A New Morning",
+    "chapter": "Chapter I — New Life",
+    "summary": "Begin the story at home and get ready for the first day in Los Pacos.",
+    "objectives": [
+      "Leave the home and meet Miroslava in the living room.",
+      "Walk outside and reach the parked GCT vehicle.",
+      "Enter the vehicle and drive to the marked meeting point.",
+      "Meet the first contact and finish the introduction."
+    ],
+    "reward": {
+      "money": 150,
+      "unlock": []
+    }
+  },
+  {
+    "id": 2,
+    "title": "Our Neighborhood",
+    "chapter": "Chapter I — New Life",
+    "summary": "Explore the nearby streets and learn the map.",
+    "objectives": [
+      "Visit the local square.",
+      "Follow the GPS marker to the small shop.",
+      "Return to the home area."
+    ],
+    "reward": {
+      "money": 100,
+      "unlock": []
+    }
+  },
+  {
+    "id": 3,
+    "title": "A First Drive",
+    "chapter": "Chapter I — New Life",
+    "summary": "Learn the basic vehicle controls in a calm driving activity.",
+    "objectives": [
+      "Enter the vehicle.",
+      "Drive along the marked coastal route.",
+      "Park inside the highlighted parking area."
+    ],
+    "reward": {
+      "money": 200,
+      "unlock": [
+        "garage_basics"
+      ]
+    }
+  }
+]
