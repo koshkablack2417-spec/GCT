@@ -1,0 +1,52 @@
+{
+  "playable_start": [
+    "konstantin",
+    "miroslava"
+  ],
+  "unlockable": [
+    "yashin",
+    "lucy"
+  ],
+  "characters": [
+    {
+      "id": "konstantin",
+      "display_name": "Константин",
+      "status": "starting",
+      "relationships": {
+        "partner": "miroslava",
+        "close_friend": "yashin"
+      },
+      "visual_reference": "user_supplied_private_reference; do not redistribute source photo"
+    },
+    {
+      "id": "miroslava",
+      "display_name": "Мирослава",
+      "status": "starting",
+      "relationships": {
+        "partner": "konstantin",
+        "close_friend": "lucy"
+      }
+    },
+    {
+      "id": "yashin",
+      "display_name": "Яшин",
+      "status": "unlockable",
+      "unlock_after_mission": 15,
+      "relationships": {
+        "close_friend": "konstantin",
+        "partner": "lucy"
+      }
+    },
+    {
+      "id": "lucy",
+      "display_name": "Люся",
+      "status": "unlockable",
+      "unlock_after_mission": 15,
+      "relationships": {
+        "close_friend": "miroslava",
+        "partner": "yashin"
+      }
+    }
+  ],
+  "group_chat_unlock_after_mission": 16
+}
