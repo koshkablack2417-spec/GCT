@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/procedural_car.gd" id="1_car"]
+[ext_resource type="Script" path="res://scripts/car_controller.gd" id="2_drive"]
+
+[sub_resource type="BoxShape3D" id="CarCollision"]
+size = Vector3(2.05, 1.15, 4.2)
+
+[node name="GCTTerraSUV" type="RigidBody3D"]
+mass = 1850.0
+script = ExtResource("2_drive")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.82, 0)
+shape = SubResource("CarCollision")
+
+[node name="VisualModel" type="Node3D" parent="."]
+position = Vector3(0, 0.12, 0)
+script = ExtResource("1_car")
+body_style = "SUV"
+paint_color = Color(0.16, 0.22, 0.18, 1)
