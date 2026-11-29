@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/models/gct_character_model.gd" id="1"]
+
+[node name="MiroslavaBlockout" type="Node3D"]
+script = ExtResource("1")
+outfit_color = Color(0.42, 0.12, 0.16, 1)
+hair_color = Color(0.18, 0.10, 0.07, 1)
