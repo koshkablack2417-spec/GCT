@@ -36,6 +36,7 @@ This is an early Godot 4 foundation with procedural blockout assets and design d
 - [Vehicle fleet specification](docs/VEHICLE_FLEET.md)
 - [Vehicle factory](scripts/vehicles/vehicle_factory.gd)
 - [Vehicle interaction prototype](docs/VEHICLE_INTERACTION.md)
+- [Vehicle fleet smoke test](tests/vehicle_fleet_smoke_test.gd)
 - [Production roadmap](docs/ROADMAP.md)
 - [Production bible](docs/PRODUCTION_BIBLE.md)
 - [3D coastal map blockout](docs/COASTAL_MAP_BLOCKOUT.md)
