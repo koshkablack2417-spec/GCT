@@ -5,7 +5,7 @@ extends Node3D
 const TrafficScript = preload("res://scripts/world/traffic_car.gd")
 const PedestrianScript = preload("res://scripts/world/pedestrian_walker.gd")
 const SharkScript = preload("res://scripts/world/shark_swimmer.gd")
-const DrivableCoupeScene = preload("res://scenes/vehicles/gct_coupe.tscn")
+const VehicleFactory = preload("res://scripts/vehicles/vehicle_factory.gd")
 
 func _ready() -> void:
     _build_land()
@@ -173,11 +173,23 @@ func _build_palms() -> void:
             add_child(leaf)
 
 func _spawn_drivable_vehicle() -> void:
-    var vehicle := DrivableCoupeScene.instantiate() as RigidBody3D
-    vehicle.name = "PlayerCar_GCTCoupe"
-    add_child(vehicle)
-    vehicle.position = Vector3(-3.0, -0.25, 3.2)
-    vehicle.rotation.y = PI / 2.0
+    var showroom_vehicles := [
+        {"id": "gct_coupe_s1", "position": Vector3(-3.0, -0.25, 3.2), "rotation": PI / 2.0},
+        {"id": "gct_sport_sedan_s1", "position": Vector3(-72.0, -0.25, 23.0), "rotation": 0.0},
+        {"id": "gct_terra_suv_s1", "position": Vector3(-66.5, -0.25, 23.0), "rotation": 0.0},
+        {"id": "gct_vista_hatch", "position": Vector3(-61.0, -0.25, 23.0), "rotation": 0.0},
+        {"id": "gct_ranger_pickup", "position": Vector3(-55.5, -0.25, 23.0), "rotation": 0.0},
+        {"id": "gct_taxi_sedan", "position": Vector3(58.0, -0.25, 25.0), "rotation": PI},
+        {"id": "gct_courier_van", "position": Vector3(64.0, -0.25, 25.0), "rotation": PI}
+    ]
+    for spec in showroom_vehicles:
+        var vehicle := VehicleFactory.create_vehicle(str(spec["id"]))
+        if vehicle == null:
+            continue
+        vehicle.name = "PlayerCar_" + str(spec["id"])
+        add_child(vehicle)
+        vehicle.position = spec["position"]
+        vehicle.rotation.y = float(spec["rotation"])
 
 func _spawn_traffic() -> void:
     for i in range(5):
