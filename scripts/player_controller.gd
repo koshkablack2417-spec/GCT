@@ -10,6 +10,7 @@ var swimming := false
 var swim_zone: Area3D
 
 func _ready() -> void:
+    add_to_group("player")
     var swim_nodes := get_tree().get_nodes_in_group("swim_zone")
     if not swim_nodes.is_empty():
         swim_zone = swim_nodes[0] as Area3D
