@@ -8,7 +8,7 @@ Runtime data: `scripts/vehicles/vehicle_catalog.gd`.
 
 ## Procedural vehicle pipeline
 
-- `scripts/procedural_car.gd` supports 17 reusable body blockout styles.
+- `scripts/procedural_car.gd` supports 18 reusable body blockout styles.
 - `scripts/vehicles/vehicle_factory.gd` maps catalogue body types to visual styles, collision dimensions, handling values and paint presets.
 - `scripts/car_controller.gd` provides the shared player-gated arcade controller.
 - The first coastal blockout spawns seven drivable vehicles: coupe, sport sedan, SUV, hatchback, pickup, taxi and van.
@@ -36,6 +36,10 @@ Runtime data: `scripts/vehicles/vehicle_catalog.gd`.
 - Police and rescue vehicles are fictional game props; no real emergency-service insignia.
 - Paint options are selectable cosmetic presets; future garage work will add custom RGB/HSV paint, rims, wheel finish, window tint and interior trim.
 
+## Automated smoke test
+
+Run `godot --headless --path . --script res://tests/vehicle_fleet_smoke_test.gd` from the project root. This checks all 24 catalogue IDs, factory creation, driver controller registration and procedural mesh generation. It still needs to be run in a local Godot 4 installation.
+
 ## Production-quality work still required
 
-The 24 catalogue entries are design data, not 24 individually sculpted, production-ready models. The 17 procedural body styles are greybox meshes. They still need Blender-authored topology, UVs, PBR textures, detailed interiors, glass, door seams, wheel rigs, suspension, lights, sound, LODs, collision tuning, damage visuals and performance profiling. Vehicle physics and the current map have not yet been run in Godot in this environment.
+The 24 catalogue entries are design data, not 24 individually sculpted, production-ready models. The 18 procedural body styles are greybox meshes. They still need Blender-authored topology, UVs, PBR textures, detailed interiors, glass, door seams, wheel rigs, suspension, lights, sound, LODs, collision tuning, damage visuals and performance profiling. Vehicle physics and the current map have not yet been run in Godot in this environment.
