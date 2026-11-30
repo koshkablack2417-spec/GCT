@@ -93,7 +93,7 @@ func _request_taxi() -> void:
     var world := player.get_parent()
     world.add_child(taxi)
     taxi.global_position = player.global_position + Vector3(18.0, 0.0, 9.0)
-    taxi.arrived.connect(_on_taxi_arrived)
+    taxi.connect("arrived", Callable(self, "_on_taxi_arrived"))
     status_label.text = "Такси заказано. Машина уже едет!"
 
 func _on_taxi_arrived() -> void:
