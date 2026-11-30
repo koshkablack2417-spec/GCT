@@ -82,6 +82,23 @@ func get_action_label(action_name: String) -> String:
             return OS.get_keycode_string(event.physical_keycode)
     return "—"
 
+func get_action_bindings_text(action_name: String) -> String:
+    if not InputMap.has_action(action_name):
+        return "—"
+    var keyboard_labels: Array[String] = []
+    var controller_labels: Array[String] = []
+    for event in InputMap.action_get_events(action_name):
+        if event is InputEventKey:
+            keyboard_labels.append(OS.get_keycode_string(event.physical_keycode))
+        elif event is InputEventJoypadButton:
+            controller_labels.append(_joy_button_name(event.button_index))
+    var parts: Array[String] = []
+    if not controller_labels.is_empty():
+        parts.append("Геймпад: " + ", ".join(controller_labels))
+    if not keyboard_labels.is_empty():
+        parts.append("Клавиатура: " + ", ".join(keyboard_labels))
+    return " | ".join(parts) if not parts.is_empty() else "—"
+
 func _joy_button_name(button_index: int) -> String:
     match button_index:
         JOY_BUTTON_A: return "КРЕСТ"
