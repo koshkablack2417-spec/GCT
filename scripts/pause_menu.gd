@@ -220,7 +220,7 @@ func _show_controls_page() -> void:
         row.add_child(action_label)
         var bind_button := Button.new()
         bind_button.custom_minimum_size = Vector2(260, 42)
-        bind_button.text = "НАЗНАЧИТЬ: " + InputSetup.get_action_label(action_name)
+        bind_button.text = "НАЗНАЧИТЬ: " + InputSetup.get_action_bindings_text(action_name)
         bind_button.pressed.connect(_begin_rebind.bind(action_name))
         row.add_child(bind_button)
         rebind_buttons[action_name] = bind_button
