@@ -35,6 +35,7 @@ This is an early Godot 4 foundation with procedural blockout assets and design d
 - [3D asset catalog](docs/3D_ASSET_CATALOG.md)
 - [Production roadmap](docs/ROADMAP.md)
 - [Production bible](docs/PRODUCTION_BIBLE.md)
+- [3D coastal map blockout](docs/COASTAL_MAP_BLOCKOUT.md)
 
 ## License
 No license has been selected yet. Do not assume the project is open for reuse until a license is added.
