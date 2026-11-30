@@ -200,7 +200,30 @@ func _make_traffic_car(index: int) -> Node3D:
             wheel.position = Vector3(x, 0.38, z)
             wheel.material_override = tire_mat
             car.add_child(wheel)
+    _add_license_plate(car, "GCT %04d" % (2047 + index * 137), Vector3(0, 0.73, -1.94), 0.0)
+    _add_license_plate(car, "GCT %04d" % (2047 + index * 137), Vector3(0, 0.73, 1.94), PI)
     return car
+
+func _add_license_plate(parent: Node3D, registration: String, plate_position: Vector3, y_rotation: float) -> void:
+    var plate := MeshInstance3D.new()
+    var plate_mesh := BoxMesh.new()
+    plate_mesh.size = Vector3(0.82, 0.22, 0.035)
+    plate.mesh = plate_mesh
+    plate.position = plate_position
+    plate.rotation.y = y_rotation
+    plate.material_override = _mat(Color(0.96, 0.96, 0.92), 0.55)
+    parent.add_child(plate)
+
+    var characters := Label3D.new()
+    characters.text = registration
+    characters.font_size = 28
+    characters.pixel_size = 0.0035
+    characters.modulate = Color(0.015, 0.015, 0.018)
+    characters.position = plate_position + Vector3(0, 0, -0.021 if y_rotation == 0.0 else 0.021)
+    characters.rotation.y = y_rotation
+    characters.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    characters.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+    parent.add_child(characters)
 
 func _spawn_pedestrians() -> void:
     for i in range(8):
