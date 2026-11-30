@@ -58,6 +58,10 @@ func _ensure_action(action_name: String) -> void:
 func rebind_action(action_name: String, event: InputEvent) -> void:
     if action_name == "pause" or not InputMap.has_action(action_name):
         return
+    if event is InputEventJoypadButton and event.button_index == JOY_BUTTON_START:
+        return
+    if event is InputEventKey and (event.keycode == KEY_ESCAPE or event.physical_keycode == KEY_ESCAPE):
+        return
     var is_key := event is InputEventKey
     var is_button := event is InputEventJoypadButton
     if not is_key and not is_button:
