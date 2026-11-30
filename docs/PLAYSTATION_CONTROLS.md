@@ -1,46 +1,32 @@
 # PlayStation 4 / PlayStation 5 Controls
 
-The game supports DualShock 4 and DualSense through Godot's generic joypad input layer. Exact button IDs can vary by operating system/driver, so validate on the target device and allow rebinding.
+The game uses Godot's generic joypad layer. Button/axis IDs can vary by operating system and controller driver; validate on actual DualShock 4 and DualSense hardware and keep rebinding available.
 
 ## Default layout
 
-| Input | On-foot action | Vehicle action |
+| Input | On foot | In a vehicle |
 |---|---|---|
 | Left stick | Move | Steer |
-| Right stick | Camera | Camera |
-| D-pad Up | Open phone | Open phone |
-| Hold D-pad Down | Character selection | Character selection |
-| D-pad Left / Right | Cycle quick item | Cycle radio / quick item |
-| Triangle | Vehicle customization when beside a vehicle/garage; context action elsewhere | Vehicle customization at a garage |
+| Right stick | Camera (planned) | Camera (planned) |
+| D-pad Up | Open CoastPhone | Open CoastPhone |
+| D-pad Down | Character selection | Character selection |
+| Triangle | Vehicle customization (planned) | Vehicle customization (planned) |
 | Circle | Context interaction / enter or exit vehicle | Exit vehicle |
-| Cross (X) | Sprint / confirm | Confirm / context action |
+| Cross | Jump | — |
 | Square | Context action | Handbrake |
-| L1 | Equipment wheel | Vehicle utility / radio category |
-| L2 | Aim / focus | Brake and reverse |
-| R1 | Context cover / quick action | Quick vehicle action |
-| R2 | Use equipped tool / confirm action | Accelerate / drive forward |
-| L3 | Toggle walk/run | Horn |
-| R3 | Look behind | Look behind |
-| Options | Pause menu | Pause menu |
-| Create / Share | Photo mode shortcut (configurable) | Photo mode shortcut (configurable) |
-| Touchpad | Map | Map |
+| L2 | — | Brake; reverse after slowing |
+| R2 | — | Accelerate |
+| Start | Pause | Pause |
 
-## Character selection
-Hold D-pad Down to open the character wheel. Select Konstantin, Miroslava, Yashin, or Lucy when unlocked. Initially, Konstantin and Miroslava are available; Yashin and Lucy unlock through the story.
+## Keyboard fallback
 
-## Vehicle driving behavior
-- R2 applies throttle and moves the vehicle forward.
-- L2 applies the brake; when the vehicle is stopped or moving slowly, continued L2 input selects reverse.
-- Square applies the handbrake for sharp turns and parking maneuvers.
-- Steering is controlled by the left stick.
-- Include configurable steering sensitivity, trigger dead zones, and optional inverted controls.
+- WASD: move / steer.
+- E: enter or exit a nearby vehicle.
+- Space: jump on foot / handbrake in a vehicle.
+- W: accelerate; S: brake/reverse; A/D: steer.
+- P: open CoastPhone.
+- Escape: pause (pause menu integration remains pending).
 
-## Safety and accessibility
-- No real-world weapon guidance is part of this control spec.
-- All actions can be rebound.
-- Provide separate sensitivity settings for camera and aiming.
-- Add vibration toggle, dead zones, and left/right-handed accessibility options.
-- The Create/Share button may be unavailable to some controller drivers; provide an in-game menu alternative.
+## Current implementation boundary
 
-## Implementation note
-The current prototype needs device testing before these mappings can be called verified on every PS4/PS5 controller and PC adapter.
+Vehicle interaction, the parked starter coupe, basic arcade driving, a vehicle follow camera and generic joypad bindings are implemented as a prototype. Camera orbit, suspension, wheel animation, vehicle damage, interior view, input rebinding and hardware-specific testing are still pending. Do not treat this mapping as validated on a physical console controller until tested.
