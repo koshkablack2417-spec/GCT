@@ -33,6 +33,7 @@ This is an early Godot 4 foundation with procedural blockout assets and design d
 - [Characters](docs/CHARACTERS.md)
 - [PlayStation controls](docs/PLAYSTATION_CONTROLS.md)
 - [3D asset catalog](docs/3D_ASSET_CATALOG.md)
+- [Vehicle fleet specification](docs/VEHICLE_FLEET.md)
 - [Production roadmap](docs/ROADMAP.md)
 - [Production bible](docs/PRODUCTION_BIBLE.md)
 - [3D coastal map blockout](docs/COASTAL_MAP_BLOCKOUT.md)
