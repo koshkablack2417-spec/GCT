@@ -1,7 +1,8 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_player"]
 [ext_resource type="PackedScene" path="res://scenes/world/gct_coastal_map.tscn" id="2_map"]
+[ext_resource type="Script" path="res://scripts/phone/coast_phone.gd" id="3_phone"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_player"]
 radius = 0.38
@@ -39,3 +40,6 @@ mesh = SubResource("CapsuleMesh_player")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
 shape = SubResource("CapsuleShape_player")
+
+[node name="CoastPhone" type="CanvasLayer" parent="."]
+script = ExtResource("3_phone")
