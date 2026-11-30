@@ -113,7 +113,22 @@ func _build_beach_and_sea() -> void:
     water.metallic = 0.08
     water.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
     water.shading_mode = BaseMaterial3D.SHADING_PER_PIXEL
-    _plane(self, "SandyBeach", Vector2(180, 16), Vector3(0, -0.02, 47), sand)
+    var beach_body := StaticBody3D.new()
+    beach_body.name = "BeachSandCollision"
+    add_child(beach_body)
+    var beach_shape_node := CollisionShape3D.new()
+    var beach_shape := BoxShape3D.new()
+    beach_shape.size = Vector3(180, 0.3, 16)
+    beach_shape_node.shape = beach_shape
+    beach_shape_node.position = Vector3(0, -0.15, 47)
+    beach_body.add_child(beach_shape_node)
+    var beach_mesh := MeshInstance3D.new()
+    var beach_plane := PlaneMesh.new()
+    beach_plane.size = Vector2(180, 16)
+    beach_mesh.mesh = beach_plane
+    beach_mesh.position = Vector3(0, -0.02, 47)
+    beach_mesh.material_override = sand
+    beach_body.add_child(beach_mesh)
     _plane(self, "SeaSurface", Vector2(180, 100), Vector3(0, 0.08, 105), water)
     var sea_zone := Area3D.new()
     sea_zone.name = "SwimZone"
