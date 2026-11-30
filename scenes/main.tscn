@@ -1,6 +1,7 @@
 [gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_player"]
+[ext_resource type="PackedScene" path="res://scenes/world/gct_coastal_map.tscn" id="2_map"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_player"]
 radius = 0.38
@@ -9,12 +10,6 @@ height = 1.8
 [sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
 radius = 0.38
 height = 1.8
-
-[sub_resource type="PlaneMesh" id="Plane_ground"]
-size = Vector2(60, 60)
-
-[sub_resource type="BoxShape3D" id="Box_ground"]
-size = Vector3(60, 0.2, 60)
 
 [sub_resource type="Environment" id="Environment_world"]
 background_mode = 1
@@ -33,14 +28,7 @@ rotation_degrees = Vector3(-48, -32, 0)
 shadow_enabled = true
 light_energy = 1.1
 
-[node name="Ground" type="StaticBody3D" parent="."]
-position = Vector3(0, -0.1, 0)
-
-[node name="GroundMesh" type="MeshInstance3D" parent="Ground"]
-mesh = SubResource("Plane_ground")
-
-[node name="GroundCollision" type="CollisionShape3D" parent="Ground"]
-shape = SubResource("Box_ground")
+[node name="CoastalMap" parent="." instance=ExtResource("2_map")]
 
 [node name="Player" type="CharacterBody3D" parent="."]
 position = Vector3(0, 0.95, 0)
