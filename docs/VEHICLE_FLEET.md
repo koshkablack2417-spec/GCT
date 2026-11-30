@@ -1,30 +1,32 @@
 # GRAND COAST — Vehicle Fleet Specification
 
-## Fleet target
+## Fleet catalogue
 
-The initial catalogue defines **24 original vehicle identities** across 9 gameplay classes. These are design/data entries, not 24 finished 3D models. The existing coupe, sport sedan and Terra SUV blockouts remain the first geometry prototypes.
+The catalogue defines **24 original vehicle identities** across 12 classes. Entries carry stable IDs, body types, seats, target speed, acceleration and handling ratings, mass, drivetrain, paint options and unlock category.
 
-## Vehicle classes
+Runtime data: `scripts/vehicles/vehicle_catalog.gd`.
 
-| Class | Planned identities | Gameplay role |
+## Procedural vehicle pipeline
+
+- `scripts/procedural_car.gd` supports 17 reusable body blockout styles.
+- `scripts/vehicles/vehicle_factory.gd` maps catalogue body types to visual styles, collision dimensions, handling values and paint presets.
+- `scripts/car_controller.gd` provides the shared player-gated arcade controller.
+- The first coastal blockout spawns seven drivable vehicles: coupe, sport sedan, SUV, hatchback, pickup, taxi and van.
+- The coupe is parked close to the starting player; other examples are placed in two small parking/display areas.
+
+## Classes and examples
+
+| Class | Planned identities | Examples |
 |---|---:|---|
-| Sports / super | 4 | Responsive performance cars |
-| Sports sedan | 1 | Fast everyday driving |
-| City | 1 | Compact urban transport |
-| Luxury | 2 | Premium comfort |
-| SUV / off-road | 3 | Family and rough-road use |
-| Utility / family | 5 | Vans, pickup, estate, minivan and truck |
-| Classic | 2 | Collectible older designs |
-| Service | 5 | Taxi, police and rescue traffic |
-| Public transport | 1 | City bus |
-
-## Data source
-
-Runtime catalogue: `scripts/vehicles/vehicle_catalog.gd`
-
-Each entry includes a stable ID, original model name, class, body type, seat count, target top speed, acceleration rating, handling rating, mass, drivetrain, paint options and unlock category.
-
-Performance values are **design targets**, not measured physics. The vehicle controller must translate these values into Godot physics parameters and be tuned through playtesting.
+| Sports / super | 4 | Sirocco, Marina, Vento GT, Nova RS |
+| Sports sedan | 1 | Meridian |
+| City | 1 | Vista |
+| Luxury | 2 | Atlas L, Crown |
+| SUV / off-road | 3 | Terra, Terra XL, Dune |
+| Utility / family | 5 | Ranger, Courier, Family, Coastline, Hauler |
+| Classic | 2 | Sol Classic, Avenida |
+| Service | 5 | CityCab, CityCab XL, Patrol, Patrol XL, Rescue |
+| Public transport | 1 | MetroBus |
 
 ## Original design rules
 
@@ -34,15 +36,6 @@ Performance values are **design targets**, not measured physics. The vehicle con
 - Police and rescue vehicles are fictional game props; no real emergency-service insignia.
 - Paint options are selectable cosmetic presets; future garage work will add custom RGB/HSV paint, rims, wheel finish, window tint and interior trim.
 
-## Production implementation order
+## Production-quality work still required
 
-1. **Driveable foundation:** one vehicle scene with stable enter/exit, steering, throttle, braking, reverse, handbrake, follow camera and collision.
-2. **Shared vehicle resource:** move tuning values into a reusable data resource and connect this catalogue.
-3. **Fleet geometry:** finish 3 base body rigs (coupe, sedan, SUV), then derive original variants with distinct proportions and authored mesh changes.
-4. **Traffic population:** spawn a budgeted mix of compact cars, sedans, vans, taxis and service vehicles; avoid spawning all 24 at once.
-5. **Garage:** vehicle selection, ownership, paint, wheel options, saved configuration and preview camera.
-6. **Quality:** wheel/suspension animation, interior, lights, sound, LODs, collision proxies, damage visuals and performance profiling.
-
-## Current limitations
-
-This catalogue does not itself create meshes, drivable scenes, traffic AI, a dealership, garage UI or vehicle physics. Those must be implemented and validated in separate milestones. Existing procedural traffic cars are visual blockouts and currently move along a simple straight segment.
+The 24 catalogue entries are design data, not 24 individually sculpted, production-ready models. The 17 procedural body styles are greybox meshes. They still need Blender-authored topology, UVs, PBR textures, detailed interiors, glass, door seams, wheel rigs, suspension, lights, sound, LODs, collision tuning, damage visuals and performance profiling. Vehicle physics and the current map have not yet been run in Godot in this environment.
