@@ -16,6 +16,7 @@ Create an original, grounded third-person open-world game for PC first, with Cos
 - One compact, recognizable Los Pacos street block.
 - One fully controllable character with third-person camera.
 - One original vehicle with enter/exit, throttle, brake, reverse, steering, handbrake and camera.
+- Seven catalogue-driven drivable vehicle prototypes are now wired into the first blockout; runtime validation remains pending.
 - One home interior, one street, one small shop and one mission destination.
 - One complete opening mission, objective tracker, map marker and mission completion.
 - Save/load with at least three slots and safe handling of corrupt/older saves.
