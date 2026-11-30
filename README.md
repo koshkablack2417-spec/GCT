@@ -36,6 +36,8 @@ This is an early Godot 4 foundation with procedural blockout assets and design d
 - [Production roadmap](docs/ROADMAP.md)
 - [Production bible](docs/PRODUCTION_BIBLE.md)
 - [3D coastal map blockout](docs/COASTAL_MAP_BLOCKOUT.md)
+- [CoastPhone taxi service](docs/COAST_PHONE_TAXI.md)
+- [License plate style](docs/LICENSE_PLATES.md)
 
 ## License
 No license has been selected yet. Do not assume the project is open for reuse until a license is added.
