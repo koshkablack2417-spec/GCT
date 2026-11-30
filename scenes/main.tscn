@@ -1,17 +1,16 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=8 format=3]
 
 [ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_player"]
 [ext_resource type="PackedScene" path="res://scenes/world/gct_coastal_map.tscn" id="2_map"]
 [ext_resource type="Script" path="res://scripts/phone/coast_phone.gd" id="3_phone"]
+[ext_resource type="Script" path="res://scripts/pause_menu.gd" id="4_pause"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_player"]
 radius = 0.38
 height = 1.8
-
 [sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
 radius = 0.38
 height = 1.8
-
 [sub_resource type="Environment" id="Environment_world"]
 background_mode = 1
 background_color = Color(0.45, 0.65, 0.82, 1)
@@ -20,26 +19,21 @@ ambient_light_color = Color(0.8, 0.84, 0.9, 1)
 ambient_light_energy = 0.6
 
 [node name="GrandCoastPrototype" type="Node3D"]
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_world")
-
 [node name="Sun" type="DirectionalLight3D" parent="."]
 rotation_degrees = Vector3(-48, -32, 0)
 shadow_enabled = true
 light_energy = 1.1
-
 [node name="CoastalMap" parent="." instance=ExtResource("2_map")]
-
 [node name="Player" type="CharacterBody3D" parent="."]
 position = Vector3(0, 0.95, 0)
 script = ExtResource("1_player")
-
 [node name="Visual" type="MeshInstance3D" parent="Player"]
 mesh = SubResource("CapsuleMesh_player")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
 shape = SubResource("CapsuleShape_player")
-
 [node name="CoastPhone" type="CanvasLayer" parent="."]
 script = ExtResource("3_phone")
+[node name="PauseMenu" type="CanvasLayer" parent="."]
+script = ExtResource("4_pause")
