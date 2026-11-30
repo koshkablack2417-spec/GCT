@@ -5,12 +5,14 @@ extends Node3D
 const TrafficScript = preload("res://scripts/world/traffic_car.gd")
 const PedestrianScript = preload("res://scripts/world/pedestrian_walker.gd")
 const SharkScript = preload("res://scripts/world/shark_swimmer.gd")
+const DrivableCoupeScene = preload("res://scenes/vehicles/gct_coupe.tscn")
 
 func _ready() -> void:
     _build_land()
     _build_town()
     _build_beach_and_sea()
     _build_palms()
+    _spawn_drivable_vehicle()
     _spawn_traffic()
     _spawn_pedestrians()
     _spawn_marine_life()
@@ -169,6 +171,13 @@ func _build_palms() -> void:
             leaf.rotation_degrees.x = -12
             leaf.material_override = leaf_mat
             add_child(leaf)
+
+func _spawn_drivable_vehicle() -> void:
+    var vehicle := DrivableCoupeScene.instantiate() as RigidBody3D
+    vehicle.name = "PlayerCar_GCTCoupe"
+    add_child(vehicle)
+    vehicle.position = Vector3(-3.0, -0.25, 3.2)
+    vehicle.rotation.y = PI / 2.0
 
 func _spawn_traffic() -> void:
     for i in range(5):
