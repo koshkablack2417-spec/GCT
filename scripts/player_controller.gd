@@ -113,7 +113,7 @@ func _update_nearby_vehicle() -> void:
             nearby_vehicle = vehicle
 
     if is_instance_valid(nearby_vehicle):
-        hint_label.text = "E / ○  —  Сесть в автомобиль"
+        hint_label.text = "[" + InputSetup.get_action_label("interact") + "]  —  Сесть в автомобиль"
         hint_label.visible = true
     else:
         hint_label.visible = false
@@ -131,7 +131,7 @@ func _enter_vehicle(vehicle: RigidBody3D) -> void:
     collision_mask = 0
     player_camera.current = false
     vehicle.call("set_player_driving", true)
-    hint_label.text = "○  —  Выйти из автомобиля"
+    hint_label.text = "[" + InputSetup.get_action_label("interact") + "]  —  Выйти из автомобиля"
     hint_label.visible = true
 
 func _exit_vehicle() -> void:
