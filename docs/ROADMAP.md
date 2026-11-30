@@ -10,7 +10,8 @@ Create an original, grounded third-person open-world game for PC first, with Cos
 - [x] First procedural blockout assets: four character variants, vehicle variants, school/building/environment props.
 - [ ] Import and run the complete project in Godot 4.
 - [ ] Add automated project validation and asset naming rules.
-- [ ] Resolve input-map conflicts and verify controller mappings on real hardware.
+- [ ] Resolve remaining input-map conflicts and verify controller mappings on real hardware.
+- [x] Add an in-game Options overlay with map schematic, settings page and basic input rebinding (runtime validation pending).
 
 ## Milestone 1 — playable vertical slice (first release-quality target)
 - One compact, recognizable Los Pacos street block.
